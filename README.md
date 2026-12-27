@@ -1,4 +1,8 @@
-## Hi there 👋
+# Yi Huang
+
+**Affiliation:** Harbin Institute of Technology  
+**Email:**   25S103553@stu.hit.edu.cn  
+**Position:** Master's student
 
 <!--
 **mio-l/mio-l** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
